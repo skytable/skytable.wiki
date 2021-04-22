@@ -1,1 +1,1 @@
-Welcome to the terrabasedb wiki!
+Welcome to the Skytable wiki!
