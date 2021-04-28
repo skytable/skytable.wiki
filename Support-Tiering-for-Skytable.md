@@ -11,4 +11,4 @@ Skytable is written in C and Rust, together requiring several build tools and de
 |Build tools are natively shipped for this platform in a similar support-level|✔️|❌|❌|❌|
 |**Architectures**|Linux (x86_64-GNU)<br>macOS (x86_64)<br>Windows (x86_64)|macOS (arm64v8) [[see #127](https://github.com/skytable/skytable/issues/127)]|&mdash;|&mdash;|
 
->⚠️**This list maybe outdated; if it is, [please open an issue](https://github.com/skytable/skytable/issues/new/choose); thank you!**
+>⚠️**This list may be outdated; if it is, [please open an issue](https://github.com/skytable/skytable/issues/new/choose); thank you!**
