@@ -5,9 +5,9 @@ From release 0.6.0, a new way of backward compatibility for storage formats will
 
 | Storage(table) format |  Versions  | Notes |
 |----------------|------------|-------|
-|Litestore|0.3.0|Simple serialization/deserialization, expensive copies, hard concurrency|
+|Litestore|0.3.0|Simple ser/de, expensive copies, hard concurrency|
 |Fastcopy|0.3.1-0.5.2|Unzipped ser/de, fast copies, hard concurrency|
-|Sparrowlock|~0.6.0|Rapid ser/de, fast copies, easy concurrency|
+|Sparrowlock|~0.6.0|Fast ser/de, fast copies, easy concurrency|
 
 ## Upgrades
 
