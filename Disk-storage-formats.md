@@ -15,7 +15,7 @@ This is all that would need to be done to upgrade datasets from the 0.6 release:
 ```sh
 skyd upgrade -f <format>
 ```
-So, for a user upgrading from 0.5.2 to 0.6.0, they'll need to run:
+So, for a user upgrading from 0.5.2 to 0.6.0 will need to run:
 ```sh
 skyd upgrade -f neocopy # or `skyd upgrade --from neocopy`
 ```
