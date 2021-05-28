@@ -1,5 +1,5 @@
 ## Background
-From release 0.6.0, a new way of backward compatibility for storage formats will be rolled out. This feature is a part of our commitment to the reliability of Skytable as upgrading to a newer version shouldn't mean loss of data. This wiki article lists the names of in-memory storage structures (and strategies) that also correspond to the disk storage formats that have been or will be used. You will find this helpful when migrating to newer storage formats.
+From release 0.6.0, a new way of backward compatibility for storage formats has been rolled out. This feature is a part of our commitment to the reliability of Skytable as upgrading to a newer version shouldn't mean loss of data. This wiki article lists the names of in-memory storage structures (and strategies) that also correspond to the disk storage formats that have been or will be used. You will find this helpful when migrating to newer storage formats.
 
 ## Formats
 
