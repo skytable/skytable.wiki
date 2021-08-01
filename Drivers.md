@@ -6,6 +6,7 @@
 - ⭐ [C# driver](https://github.com/martinmolin/skytable-dotnet)
 
 
-> **Legend:** 
+----------------
+**Legend:** 
 - 🛡️ Official
 - ⭐ Contributed by prominent community member(s)
