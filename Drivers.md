@@ -1,7 +1,6 @@
-### Officially supported
-
+**Officially supported**
 - [Rust driver](https://github.com/skytable/client-rust)
 
-### Community powered
+**Community powered**
 
 - [C# driver](https://github.com/martinmolin/skytable-dotnet)
