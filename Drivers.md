@@ -4,6 +4,7 @@
 **Community powered**
 
 - ⭐ [C# driver](https://github.com/martinmolin/skytable-dotnet)
+- ⭐ [JavaScript/TypeScript driver](https://github.com/zhangyuannie/skytable.js) (Node)
 
 
 ----------------
